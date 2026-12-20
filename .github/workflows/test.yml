@@ -13,3 +13,5 @@ jobs:
       - run: node --test
       - run: node report.mjs
       - run: node report.mjs --history
+
+      - run: node benchmark.mjs > evaluation.json && node report.mjs evaluation.json
